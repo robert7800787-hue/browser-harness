@@ -1,3 +1,4 @@
+# Browser harness admin client helpers.
 import json
 import os
 import socket
