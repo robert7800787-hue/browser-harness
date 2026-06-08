@@ -1,3 +1,4 @@
+# Browser interaction helpers for the CDP-based harness
 """Browser control via CDP. Read, edit, extend -- this file is yours."""
 import base64, json, os, socket, time, urllib.request
 from pathlib import Path
